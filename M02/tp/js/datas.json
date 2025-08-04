@@ -1,0 +1,24 @@
+{
+    "users": [
+        {
+            "name": "Joe",
+            "age": 1,
+            "ville": "Nantes"
+        },
+        {
+            "name": "Jane",
+            "age": 2,
+            "ville": "Nantes"
+        },
+        {
+            "name": "John",
+            "age": 3,
+            "ville": "Nantes"
+        },
+        {
+            "name": "Bar",
+            "age": 4,
+            "ville": "Nantes"
+        }
+    ]
+}

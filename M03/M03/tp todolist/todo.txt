@@ -1,0 +1,14 @@
+TP Todolist
+
+
+1. Creer un formulaire HTML avec un input text et un bouton
+2. Sur le clic du bouton, ajoute un <li> dans un <ul>
+
+___________ [ajouter]
+
+- [] tache 1
+- [] tache 2
+- [] tache 3
+...
+
+3. chaque tache (<li>) possède une checkbox pour pouvoir la cocher

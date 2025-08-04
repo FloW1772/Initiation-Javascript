@@ -1,0 +1,8 @@
+
+[aria-expanded="false"] + #mainMenu {
+    display: none;
+}
+
+[aria-expanded="true"] + #mainMenu {
+    display: block;
+}
